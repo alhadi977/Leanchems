@@ -20,7 +20,7 @@ from tenacity import retry, stop_after_attempt, wait_exponential
 import re
 import openai
 import locale
-from PyPDF2 import PdfReader, PdfWriter
+from pypdf import PdfReader, PdfWriter
 from thefuzz import fuzz
 import telegram
 import asyncio
